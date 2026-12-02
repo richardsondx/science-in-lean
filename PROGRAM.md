@@ -10,6 +10,13 @@ Rule: this run creates no repo and pushes nothing.
 - Each library lets a reader state a claim before anyone checks it.
 - Coverage aims at the full field, in dependency order.
 
+## Target
+- The target is complete coverage of each field's 50 problem bench.
+- Every bench problem ends proved in our repos.
+- Neither is 0 for all 9 fields.
+- At target setting, on Dec 2, 2026, the gap was 421 of 450 problems.
+- Steward runs daily until the gap is closed.
+
 ## The Mathlib standard, in concrete terms
 - No file holds sorry or admit, at any check.
 - Axioms stay inside propext, Classical.choice, and Quot.sound only.

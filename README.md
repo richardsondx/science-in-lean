@@ -49,6 +49,8 @@ Each field has a bench of 50 problems, in 7 subfields. Each problem sits in exac
 
 Total: the gap is 421 of 450 bench problems. Rule: ours means a landed library in that repo states the bench task or a recorded form of that task's class. The bench is ours: no external bench exists for these fields.
 
+Target: Neither = 0 on every field. Steward runs daily until the gap is closed.
+
 ## Build order, foundation first
 
 1. [Astronomy](https://github.com/richardsondx/lean-astronomy)
