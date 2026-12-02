@@ -1,2 +1,47 @@
-# science-in-lean
-Science in Lean: a program to build Mathlib grade Lean libraries for the sciences that have none.
+# Science in Lean
+
+Science in Lean builds a Mathlib grade Lean proof library for each science that has none.
+
+## Part of the program
+
+This hub holds no Lean code. It holds the program charter, the nine field charters, and the nine coverage maps. Each library lives in its own repo. Lean checks every definition in each library.
+
+## Libraries
+
+| Field | Repo | Step in build order |
+| --- | --- | --- |
+| Astronomy | [lean-astronomy](https://github.com/richardsondx/lean-astronomy) | 1 |
+| Chemistry | [lean-chemistry](https://github.com/richardsondx/lean-chemistry) | 2 |
+| Biology | [lean-biology](https://github.com/richardsondx/lean-biology) | 3 |
+| Earth science | [lean-earth-science](https://github.com/richardsondx/lean-earth-science) | 4 |
+| Climate science | [lean-climate-science](https://github.com/richardsondx/lean-climate-science) | 5 |
+| Neuroscience | [lean-neuroscience](https://github.com/richardsondx/lean-neuroscience) | 6 |
+| Medicine | [lean-medicine](https://github.com/richardsondx/lean-medicine) | 7 |
+| Ecology | [lean-ecology](https://github.com/richardsondx/lean-ecology) | 8 |
+| Materials science | [lean-materials-science](https://github.com/richardsondx/lean-materials-science) | 9 |
+
+## Build order, foundation first
+
+1. [Astronomy](https://github.com/richardsondx/lean-astronomy)
+2. [Chemistry](https://github.com/richardsondx/lean-chemistry)
+3. [Earth science](https://github.com/richardsondx/lean-earth-science)
+4. [Materials science](https://github.com/richardsondx/lean-materials-science)
+5. [Biology](https://github.com/richardsondx/lean-biology)
+6. [Ecology](https://github.com/richardsondx/lean-ecology)
+7. [Neuroscience](https://github.com/richardsondx/lean-neuroscience)
+8. [Medicine](https://github.com/richardsondx/lean-medicine)
+9. [Climate science](https://github.com/richardsondx/lean-climate-science)
+
+## Counting rule
+
+A theorem count in this hub counts theorem declarations only. The count tool is grep for lines that start with theorem, per repo. Counts state the date of the count.
+
+## Charters and coverage
+
+- Program: [PROGRAM.md](PROGRAM.md)
+- Charters: the docs folder holds one CHARTER file per field.
+- Coverage: the docs folder holds one COVERAGE file per field.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
