@@ -37,17 +37,17 @@ Each field has a bench of 50 problems, in 7 subfields. Each problem sits in exac
 
 | Field | Science in Lean covers | Other Lean work covers | Neither covers (the gap) | Other Lean work |
 | --- | --- | --- | --- | --- |
-| [Astronomy](https://github.com/richardsondx/lean-astronomy/blob/main/docs/coverage-chart.png) | 1 | 3 | 46 | Physlib; smale-problems celestial mechanics formalisation |
-| [Chemistry](https://github.com/richardsondx/lean-chemistry/blob/main/docs/coverage-chart.png) | 1 | 4 | 45 | Physlib; LeanLJ; LeanChemicalTheories; LeanBET |
-| [Biology](https://github.com/richardsondx/lean-biology/blob/main/docs/coverage-chart.png) | 1 | 4 | 45 | Jones and Josephson |
-| [Earth science](https://github.com/richardsondx/lean-earth-science/blob/main/docs/coverage-chart.png) | 1 | 0 | 49 | none found |
-| [Climate science](https://github.com/richardsondx/lean-climate-science/blob/main/docs/coverage-chart.png) | 1 | 2 | 47 | Physlib |
+| [Astronomy](https://github.com/richardsondx/lean-astronomy/blob/main/docs/coverage-chart.png) | 5 | 3 | 42 | Physlib; smale-problems celestial mechanics formalisation |
+| [Chemistry](https://github.com/richardsondx/lean-chemistry/blob/main/docs/coverage-chart.png) | 4 | 4 | 42 | Physlib; LeanLJ; LeanChemicalTheories; LeanBET |
+| [Biology](https://github.com/richardsondx/lean-biology/blob/main/docs/coverage-chart.png) | 5 | 4 | 41 | Jones and Josephson |
+| [Earth science](https://github.com/richardsondx/lean-earth-science/blob/main/docs/coverage-chart.png) | 5 | 0 | 45 | none found |
+| [Climate science](https://github.com/richardsondx/lean-climate-science/blob/main/docs/coverage-chart.png) | 5 | 2 | 43 | Physlib |
 | [Neuroscience](https://github.com/richardsondx/lean-neuroscience/blob/main/docs/coverage-chart.png) | 1 | 0 | 49 | none found |
-| [Medicine](https://github.com/richardsondx/lean-medicine/blob/main/docs/coverage-chart.png) | 1 | 0 | 49 | none found |
-| [Ecology](https://github.com/richardsondx/lean-ecology/blob/main/docs/coverage-chart.png) | 1 | 2 | 47 | Palomar registry formalisations |
-| [Materials science](https://github.com/richardsondx/lean-materials-science/blob/main/docs/coverage-chart.png) | 1 | 5 | 44 | Physlib |
+| [Medicine](https://github.com/richardsondx/lean-medicine/blob/main/docs/coverage-chart.png) | 5 | 0 | 45 | none found |
+| [Ecology](https://github.com/richardsondx/lean-ecology/blob/main/docs/coverage-chart.png) | 4 | 2 | 44 | Palomar registry formalisations |
+| [Materials science](https://github.com/richardsondx/lean-materials-science/blob/main/docs/coverage-chart.png) | 5 | 5 | 40 | Physlib |
 
-Total: the gap is 421 of 450 bench problems. Rule: ours means a landed library in that repo states the bench task or a recorded form of that task's class. The bench is ours: no external bench exists for these fields.
+Total: the gap is 391 of 450 bench problems. Rule: ours means a landed library in that repo states the bench task or a recorded form of that task's class. The bench is ours: no external bench exists for these fields.
 
 Target: Neither = 0 on every field. Steward runs daily until the gap is closed.
 
