@@ -6,10 +6,21 @@ Science in Lean builds a Mathlib grade Lean proof library for each science that 
 
 This hub holds no Lean code. It holds the program charter, the nine field charters, and the nine coverage maps. Each library lives in its own repo. Lean checks every definition in each library.
 
+## Where it sits
+
+| **UPSTREAM** · [Mathlib](https://github.com/leanprover-community/mathlib4) ↑ |
+| --- |
+| Mathlib gives the base: analysis, algebra, and probability. This program builds on that base. |
+| **THIS PROGRAM** |
+| Science in Lean: the libraries below, one per science that had no Lean library. The floor of each field comes first. |
+| **ADJACENT** · [Physics in Lean](https://github.com/richardsondx/physics-in-lean) → · [Physlib](https://github.com/leanprover-community/physlib) → · [CSLib](https://github.com/leanprover/cslib) → |
+| Physics in Lean is the sister program for physics. Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from all three. It builds the checked library layer for the other sciences. |
+
 ## Libraries
 
 | Field | Repo | Step in build order |
 | --- | --- | --- |
+| Physics | [physics-in-lean](https://github.com/richardsondx/physics-in-lean) | Sister program, covers physics |
 | Astronomy | [lean-astronomy](https://github.com/richardsondx/lean-astronomy) | 1 |
 | Chemistry | [lean-chemistry](https://github.com/richardsondx/lean-chemistry) | 2 |
 | Biology | [lean-biology](https://github.com/richardsondx/lean-biology) | 3 |
