@@ -1,6 +1,6 @@
 # Science in Lean
 
-Science in Lean builds an early Lean library for each of nine named science fields. Each library states basic definitions in Lean and holds proofs for its bench problems. Most bench proofs are standalone. They do not yet run through shared definitions.
+Science in Lean builds an early Lean library for each of nine named science fields. Each library states basic definitions in Lean and holds proofs for its bench problems. 417 of 430 bench proofs are standalone. They do not yet run through shared definitions.
 
 ## Part of the program
 
@@ -12,9 +12,9 @@ This hub holds no Lean code. It holds the program charter, the nine field charte
 | --- |
 | Mathlib is the community mathematics library for Lean. These libraries do not import Mathlib yet. Each library uses Lean core only. Mathlib imports are future work. |
 | **THIS PROGRAM** |
-| Science in Lean: the libraries below, one for each of nine fields. Each library starts with a floor of basic definitions. Earlier Lean work in parts of these fields exists and is named in each library README. |
+| Science in Lean: the libraries below, one for each of nine fields. Each library starts with a floor of basic definitions. Earlier Lean work in parts of these fields exists. |
 | **ADJACENT** · [Physics in Lean](https://github.com/richardsondx/physics-in-lean) → · [Physlib](https://github.com/leanprover-community/physlib) → · [CSLib](https://github.com/leanprover/cslib) → |
-| Physics in Lean is the sister program for physics. Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from all three. It builds early checked libraries for nine named fields outside physics and computer science. |
+| Physics in Lean is the sister program for physics. Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from all three. It builds early libraries for nine named fields outside physics and computer science. Lean type-checks the definitions in each library, and Lean checks the proofs in each library. |
 
 ## Libraries
 
@@ -47,7 +47,7 @@ Each field has a bench of 50 problems, in 7 subfields. Each problem sits in exac
 | [Ecology](https://github.com/richardsondx/lean-ecology/blob/main/docs/coverage-chart.png) | 48 | 2 | 0 | Palomar registry formalisations |
 | [Materials science](https://github.com/richardsondx/lean-materials-science/blob/main/docs/coverage-chart.png) | 45 | 5 | 0 | Physlib |
 
-Total: on this program's own 450 problem bench, the uncovered count is 0. This program covers 430 problems. Other Lean work covers 20. Covers means the repo states the bench task, or a recorded form of that task's class. The program's search found no external bench for these fields, so this bench is a self-set test, not an outside standard.
+Total: on this program's own 450 problem bench, the uncovered count is 0. This program covers 430 problems. Other Lean work covers 20. Covers means the repo states the bench task, or a recorded form of that task's class, and proves it. The program's search found no external bench for these fields, so this bench is a self-set test, not an outside standard.
 
 The bench gap is 0 under the rule above. Steward now runs daily on depth: real definitions, shared lemmas, and textbook theorems in general form.
 
