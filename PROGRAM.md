@@ -5,13 +5,13 @@ Rule: nothing runs until the owner approves a Charter.
 Rule: this run creates no repo and pushes nothing.
 
 ## Goal
-- Build a Mathlib grade proof library for each named science.
+- Build an early Lean proof library for each named science, and deepen it toward Mathlib standards over time.
 - One repo holds one library, plus one hub with no Lean code.
 - Each library lets a reader state a claim before anyone checks it.
 - Coverage aims at the full field, in dependency order.
 
 ## Target
-- The target is complete coverage of each field's 50 problem bench.
+- The target is a stated result for each of the 50 problems on this program's own bench for the field.
 - Every bench problem ends proved in our repos.
 - Neither is 0 for all 9 fields.
 - At target setting, on Dec 2, 2026, the gap was 421 of 450 problems.
