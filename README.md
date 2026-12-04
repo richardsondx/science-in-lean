@@ -1,20 +1,20 @@
 # Science in Lean
 
-Science in Lean builds a Mathlib grade Lean proof library for each science that has none.
+Science in Lean builds an early Lean library for each of nine named science fields. Each library states basic definitions in Lean and holds proofs for its bench problems. Most bench proofs are standalone. They do not yet run through shared definitions.
 
 ## Part of the program
 
-This hub holds no Lean code. It holds the program charter, the nine field charters, and the nine coverage maps. Each library lives in its own repo. Lean checks every definition in each library.
+This hub holds no Lean code. It holds the program charter, the nine field charters, and the nine coverage maps. Each library lives in its own repo. Lean type-checks every definition, and Lean checks every proof in each library. A definition can still state the wrong science. Source checks for definitions are a separate audit step.
 
 ## Where it sits
 
 | **UPSTREAM** · [Mathlib](https://github.com/leanprover-community/mathlib4) ↑ |
 | --- |
-| Mathlib gives the base: analysis, algebra, and probability. This program builds on that base. |
+| Mathlib is the community mathematics library for Lean. These libraries do not import Mathlib yet. Each library uses Lean core only. Mathlib imports are future work. |
 | **THIS PROGRAM** |
-| Science in Lean: the libraries below, one per science that had no Lean library. The floor of each field comes first. |
+| Science in Lean: the libraries below, one for each of nine fields. Each library starts with a floor of basic definitions. Earlier Lean work in parts of these fields exists and is named in each library README. |
 | **ADJACENT** · [Physics in Lean](https://github.com/richardsondx/physics-in-lean) → · [Physlib](https://github.com/leanprover-community/physlib) → · [CSLib](https://github.com/leanprover/cslib) → |
-| Physics in Lean is the sister program for physics. Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from all three. It builds the checked library layer for the other sciences. |
+| Physics in Lean is the sister program for physics. Physlib is the community physics library in Lean. CSLib is the community computer science library in Lean. This program is separate from all three. It builds early checked libraries for nine named fields outside physics and computer science. |
 
 ## Libraries
 
@@ -47,9 +47,9 @@ Each field has a bench of 50 problems, in 7 subfields. Each problem sits in exac
 | [Ecology](https://github.com/richardsondx/lean-ecology/blob/main/docs/coverage-chart.png) | 48 | 2 | 0 | Palomar registry formalisations |
 | [Materials science](https://github.com/richardsondx/lean-materials-science/blob/main/docs/coverage-chart.png) | 45 | 5 | 0 | Physlib |
 
-Total: the gap is 0 of 450 bench problems. Rule: ours means a landed library in that repo states the bench task or a recorded form of that task's class. The bench is ours: no external bench exists for these fields.
+Total: on this program's own 450 problem bench, the uncovered count is 0. This program covers 430 problems. Other Lean work covers 20. Covers means the repo states the bench task, or a recorded form of that task's class. The program's search found no external bench for these fields, so this bench is a self-set test, not an outside standard.
 
-Target: Neither = 0 on every field. Steward runs daily until the gap is closed.
+The bench gap is 0 under the rule above. Steward now runs daily on depth: real definitions, shared lemmas, and textbook theorems in general form.
 
 ## Build order, foundation first
 
